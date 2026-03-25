@@ -1,0 +1,36 @@
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.AssemblyReference.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.CoreCompileInputs.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.Up2Date
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\DALL\obj\Debug\DALL.pdb

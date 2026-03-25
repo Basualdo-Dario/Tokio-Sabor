@@ -1,0 +1,24 @@
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.AssemblyReference.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.CoreCompileInputs.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\MODEL\obj\Debug\MODEL.pdb

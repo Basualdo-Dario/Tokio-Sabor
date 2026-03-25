@@ -1,0 +1,97 @@
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.Properties.Resources.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmLogin.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmInicio.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmCliente.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmEmpleado.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmMenu.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmBebida.resources
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmPlato.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe.config
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe.config
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmCliente.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmInicio.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmLogin.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmEmpleado.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmMenu.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmBebida.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmPlato.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.Properties.Resources.resources
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.Up2Date
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmCliente.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmInicio.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmLogin.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmEmpleado.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmMenu.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmBebida.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.OpcionesMenu.frmCarta.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmPlato.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.Properties.Resources.resources
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Nueva carpeta\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\UI.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\BILL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\MODEL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.AssemblyReference.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe.config
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmCliente.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmInicio.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmLogin.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmEmpleado.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmMenu.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmBebida.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.frmPlato.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.Properties.Resources.resources
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.GenerateResource.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.CoreCompileInputs.cache
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.csproj.Up2Date
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.exe
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\obj\Debug\UI.pdb
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.dll
+C:\Users\Belen\Desktop\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\ultima version\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.pdb
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.dll
+C:\Users\basua\OneDrive\Escritorio\Gestion-TokioSabor2\Gestion-TokioSabor2\UI\bin\Debug\DALL.pdb
